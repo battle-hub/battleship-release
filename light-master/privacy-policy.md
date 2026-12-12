@@ -46,6 +46,7 @@ Google keeps analytics and crash data for a limited time, set in our Firebase se
 - **Turn sharing off:** Settings > Share usage and crash data.
 - **Remove on-device data:** uninstall the App, or clear its storage in Android settings.
 - **Depending on where you live** (for example under the GDPR), you may have the right to ask about, correct or delete data about you, or to object to its use. Email us. Because the App has no account, include anything that helps us find your install, such as the date you played and your device model.
+- **Delete data already sent:** follow the steps on [Delete your data](delete-data). We handle requests within 30 days.
 
 ## Children
 
